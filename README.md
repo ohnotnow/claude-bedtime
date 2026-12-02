@@ -33,11 +33,6 @@ export CLAUDE_BEDTIME=22:30
 
 If you mess the values up - it just uses the default.
 
-## Details
-
-- Only messages typed at the claude code prompt are checked.
-- Escape counts as **No**.
-
 ## License
 
 MIT, see [LICENSE](LICENSE).
