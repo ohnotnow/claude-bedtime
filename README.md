@@ -1,8 +1,10 @@
 # bedtime
 
-A Claude Code mod that asks "Are you sure you should be working this late?" when you send a message late at night.
+A Claude Code mod that asks "Are you sure you should be working this late?" when you send a message late in the day.
 
-The mod doesn't stop you, it just nags you. Answer **Yes** and your message goes through, and you won't be asked again for 30 minutes. Answer **No** and the message is held back and left in the prompt box for the morning.
+It doesn't stop you, it just nags you. **Yes** and your message goes through (and you won't be asked again for 30 minutes). Answer **No** and the message is held back and left ready for trying in the morning.
+
+It's designed to be a check on the "just one more prompt" impulse and not a hard guardian of your time.
 
 ## Install
 
@@ -29,17 +31,12 @@ For example, in your shell profile:
 export CLAUDE_BEDTIME=22:30
 ```
 
-The window can cross midnight, so the defaults treat 01:30 as late. Invalid nonsense just uses the default.  And take a good look at yourself.
+If you mess the values up - it just uses the default.
 
 ## Details
 
-- Only messages typed at the terminal prompt are checked. `claude -p` runs, the Agent SDK and Remote Control messages go straight through.
-- Pressing Escape on the question counts as **No**.
-- The 30-minute quiet spell starts over if Claude Code restarts.
-
-## Development
-
-`claude plugin test .` runs the tests in `hooks/register.test.ts`.
+- Only messages typed at the claude code prompt are checked.
+- Escape counts as **No**.
 
 ## License
 
