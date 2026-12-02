@@ -1,0 +1,6 @@
+{
+  "name": "claude-bedtime",
+  "owner": { "name": "ohnotnow" },
+  "description": "A Claude Code mod that asks if you should really be working this late",
+  "plugins": [{ "name": "bedtime", "source": "./" }]
+}

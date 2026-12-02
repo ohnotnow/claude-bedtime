@@ -1,0 +1,7 @@
+{
+  "name": "bedtime",
+  "version": "0.1.0",
+  "description": "Asks whether you should really be working this late when you send a message after CLAUDE_BEDTIME",
+  "author": { "name": "ohnotnow" },
+  "license": "MIT"
+}
